@@ -3,11 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flow_audio/features/search/presentation/search_screen.dart';
 
 void main() {
-  runApp(
-    const ProviderScope(
-      child: FlowAudioApp(),
-    ),
-  );
+  runApp(const ProviderScope(child: FlowAudioApp()));
 }
 
 class FlowAudioApp extends StatelessWidget {
@@ -17,7 +13,7 @@ class FlowAudioApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: search_screen();
+      home: SearchScreen(),
     );
   }
 }

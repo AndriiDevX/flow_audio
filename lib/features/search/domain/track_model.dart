@@ -1,4 +1,4 @@
-class Track{
+class Track {
   final String id;
   final String title;
   final String artist;
@@ -8,6 +8,6 @@ class Track{
     required this.id,
     required this.title,
     required this.artist,
-    required this.thumbnailUrl
+    required this.thumbnailUrl,
   });
 }
